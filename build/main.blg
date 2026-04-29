@@ -1,0 +1,19 @@
+[2] Config.pm:307> INFO - This is Biber 2.19
+[3] Config.pm:310> INFO - Logfile is 'build/main.blg'
+[224] biber-darwin:340> INFO - === Wed Apr 29, 2026, 23:07:06
+[283] Biber.pm:419> INFO - Reading 'build/main.bcf'
+[616] Biber.pm:979> INFO - Found 24 citekeys in bib section 0
+[661] Biber.pm:4419> INFO - Processing section 0
+[686] Biber.pm:4610> INFO - Looking for bibtex file 'references.bib' for section 0
+[691] bibtex.pm:1713> INFO - LaTeX decoding ...
+[807] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[1671] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1671] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1671] Biber.pm:4239> INFO - Sorting list 'nyt/apasortcite//global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[1671] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[1909] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1910] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1910] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[1910] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[2036] bbl.pm:660> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
+[2185] bbl.pm:763> INFO - Output to build/main.bbl
