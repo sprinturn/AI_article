@@ -6,6 +6,11 @@ cd "$SCRIPT_DIR"
 
 mkdir -p build
 
+if ! command -v python3 >/dev/null 2>&1; then
+  echo "Error: python3 is not installed or not on PATH." >&2
+  exit 1
+fi
+
 if ! command -v latexmk >/dev/null 2>&1; then
   echo "Error: latexmk is not installed or not on PATH." >&2
   exit 1
@@ -20,6 +25,8 @@ if ! command -v biber >/dev/null 2>&1; then
   echo "Error: biber is not installed or not on PATH." >&2
   exit 1
 fi
+
+python3 scripts/generate_css_illustration.py
 
 latexmk -xelatex -interaction=nonstopmode -file-line-error -outdir=build main.tex
 

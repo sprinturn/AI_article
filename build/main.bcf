@@ -2831,54 +2831,69 @@
   <bcf:section number="0">
     <bcf:citekey order="1" intorder="1">lazer2009computational</bcf:citekey>
     <bcf:citekey order="1" intorder="2">salganik2018bit</bcf:citekey>
-    <bcf:citekey order="2" intorder="1">epstein1996growing</bcf:citekey>
-    <bcf:citekey order="2" intorder="2">gilbert2005simulation</bcf:citekey>
-    <bcf:citekey order="2" intorder="3">nasem2024digitaltwins</bcf:citekey>
-    <bcf:citekey order="3" intorder="1">park2023generative</bcf:citekey>
-    <bcf:citekey order="3" intorder="2">wang2023survey</bcf:citekey>
-    <bcf:citekey order="4" intorder="1">axelrod1997advancing</bcf:citekey>
-    <bcf:citekey order="4" intorder="2">epstein1999generative</bcf:citekey>
-    <bcf:citekey order="4" intorder="3">schelling1971dynamic</bcf:citekey>
-    <bcf:citekey order="5" intorder="1">schelling1971dynamic</bcf:citekey>
-    <bcf:citekey order="6" intorder="1">axelrod1997advancing</bcf:citekey>
+    <bcf:citekey order="2" intorder="1">conte2012manifesto</bcf:citekey>
+    <bcf:citekey order="3" intorder="1">epstein1996growing</bcf:citekey>
+    <bcf:citekey order="3" intorder="2">gilbert2005simulation</bcf:citekey>
+    <bcf:citekey order="3" intorder="3">nasem2024digitaltwins</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">park2023generative</bcf:citekey>
+    <bcf:citekey order="4" intorder="2">wang2023survey</bcf:citekey>
+    <bcf:citekey order="5" intorder="1">axelrod1997advancing</bcf:citekey>
+    <bcf:citekey order="5" intorder="2">epstein1999generative</bcf:citekey>
+    <bcf:citekey order="5" intorder="3">schelling1971dynamic</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">schelling1971dynamic</bcf:citekey>
     <bcf:citekey order="7" intorder="1">axelrod1997advancing</bcf:citekey>
-    <bcf:citekey order="8" intorder="1">epstein1999generative</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">axelrod1997advancing</bcf:citekey>
     <bcf:citekey order="9" intorder="1">epstein1999generative</bcf:citekey>
-    <bcf:citekey order="10" intorder="1">epstein1996growing</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">epstein1999generative</bcf:citekey>
     <bcf:citekey order="11" intorder="1">epstein1996growing</bcf:citekey>
-    <bcf:citekey order="12" intorder="1">macy2002factors</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">epstein1996growing</bcf:citekey>
     <bcf:citekey order="13" intorder="1">macy2002factors</bcf:citekey>
-    <bcf:citekey order="14" intorder="1">gilbert2005simulation</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">macy2002factors</bcf:citekey>
     <bcf:citekey order="15" intorder="1">gilbert2005simulation</bcf:citekey>
-    <bcf:citekey order="16" intorder="1">wilensky2015introduction</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">gilbert2005simulation</bcf:citekey>
     <bcf:citekey order="17" intorder="1">wilensky2015introduction</bcf:citekey>
-    <bcf:citekey order="18" intorder="1">railsback2019agent</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">wilensky2015introduction</bcf:citekey>
     <bcf:citekey order="19" intorder="1">railsback2019agent</bcf:citekey>
-    <bcf:citekey order="20" intorder="1">hedstrom2010causal</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">railsback2019agent</bcf:citekey>
     <bcf:citekey order="21" intorder="1">hedstrom2010causal</bcf:citekey>
-    <bcf:citekey order="22" intorder="1">lazer2009computational</bcf:citekey>
-    <bcf:citekey order="23" intorder="1">lazer2009computational</bcf:citekey>
-    <bcf:citekey order="24" intorder="1">salganik2018bit</bcf:citekey>
-    <bcf:citekey order="25" intorder="1">salganik2018bit</bcf:citekey>
-    <bcf:citekey order="26" intorder="1">nasem2024digitaltwins</bcf:citekey>
-    <bcf:citekey order="27" intorder="1">park2023generative</bcf:citekey>
-    <bcf:citekey order="28" intorder="1">park2023generative</bcf:citekey>
-    <bcf:citekey order="29" intorder="1">wang2023survey</bcf:citekey>
-    <bcf:citekey order="30" intorder="1">wang2023survey</bcf:citekey>
-    <bcf:citekey order="31" intorder="1">argyle2023out</bcf:citekey>
-    <bcf:citekey order="32" intorder="1">argyle2023out</bcf:citekey>
-    <bcf:citekey order="33" intorder="1">horton2023large</bcf:citekey>
-    <bcf:citekey order="34" intorder="1">horton2023large</bcf:citekey>
-    <bcf:citekey order="35" intorder="1">barocas2016big</bcf:citekey>
-    <bcf:citekey order="35" intorder="2">bender2021dangers</bcf:citekey>
-    <bcf:citekey order="35" intorder="3">boyd2012critical</bcf:citekey>
-    <bcf:citekey order="35" intorder="4">caliskan2017semantics</bcf:citekey>
-    <bcf:citekey order="36" intorder="1">collins2024validation</bcf:citekey>
-    <bcf:citekey order="36" intorder="2">grimm2020odd</bcf:citekey>
-    <bcf:citekey order="36" intorder="3">tenbroeke2016sensitivity</bcf:citekey>
-    <bcf:citekey order="37" intorder="1">epstein1999generative</bcf:citekey>
-    <bcf:citekey order="38" intorder="1">epstein1999generative</bcf:citekey>
-    <bcf:citekey order="39" intorder="1">morgan1999models</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">hedstrom2010causal</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">sterman2000business</bcf:citekey>
+    <bcf:citekey order="23" intorder="2">macal2016everything</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">lazer2009computational</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">lazer2009computational</bcf:citekey>
+    <bcf:citekey order="26" intorder="1">salganik2018bit</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">salganik2018bit</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">nasem2024digitaltwins</bcf:citekey>
+    <bcf:citekey order="29" intorder="1">park2023generative</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">park2023generative</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">wang2023survey</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">wang2023survey</bcf:citekey>
+    <bcf:citekey order="33" intorder="1">argyle2023out</bcf:citekey>
+    <bcf:citekey order="34" intorder="1">argyle2023out</bcf:citekey>
+    <bcf:citekey order="35" intorder="1">horton2023large</bcf:citekey>
+    <bcf:citekey order="36" intorder="1">horton2023large</bcf:citekey>
+    <bcf:citekey order="37" intorder="1">barocas2016big</bcf:citekey>
+    <bcf:citekey order="37" intorder="2">bender2021dangers</bcf:citekey>
+    <bcf:citekey order="37" intorder="3">boyd2012critical</bcf:citekey>
+    <bcf:citekey order="37" intorder="4">caliskan2017semantics</bcf:citekey>
+    <bcf:citekey order="38" intorder="1">eddy2012model</bcf:citekey>
+    <bcf:citekey order="39" intorder="1">grimm2020odd</bcf:citekey>
+    <bcf:citekey order="40" intorder="1">grimm2014trace</bcf:citekey>
+    <bcf:citekey order="41" intorder="1">windrum2007empirical</bcf:citekey>
+    <bcf:citekey order="41" intorder="2">moss2008alternative</bcf:citekey>
+    <bcf:citekey order="41" intorder="3">collins2024validation</bcf:citekey>
+    <bcf:citekey order="41" intorder="4">grimm2020odd</bcf:citekey>
+    <bcf:citekey order="41" intorder="5">tenbroeke2016sensitivity</bcf:citekey>
+    <bcf:citekey order="42" intorder="1">axtell1996aligning</bcf:citekey>
+    <bcf:citekey order="43" intorder="1">windrum2007empirical</bcf:citekey>
+    <bcf:citekey order="43" intorder="2">moss2008alternative</bcf:citekey>
+    <bcf:citekey order="44" intorder="1">klugl2008validation</bcf:citekey>
+    <bcf:citekey order="44" intorder="2">grimm2014trace</bcf:citekey>
+    <bcf:citekey order="44" intorder="3">grimm2020odd</bcf:citekey>
+    <bcf:citekey order="45" intorder="1">epstein1999generative</bcf:citekey>
+    <bcf:citekey order="46" intorder="1">epstein1999generative</bcf:citekey>
+    <bcf:citekey order="47" intorder="1">shmueli2010explain</bcf:citekey>
+    <bcf:citekey order="48" intorder="1">morgan1999models</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nyt">

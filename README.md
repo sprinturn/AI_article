@@ -4,8 +4,6 @@ This folder contains the original Markdown draft and a separate LaTeX project th
 
 ## Files
 
-- `# From Measuring Society to Building Art.md`
-  The original Markdown source. It is preserved unchanged.
 - `main.tex`
   The LaTeX manuscript source.
 - `references.bib`

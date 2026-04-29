@@ -5,6 +5,7 @@
 \usepackage{setspace}
 \usepackage{fontspec}
 \usepackage{microtype}
+\usepackage{graphicx}
 \usepackage{hyperref}
 \usepackage{booktabs}
 \usepackage{longtable}
@@ -13,15 +14,21 @@
 \usepackage{csquotes}
 \usepackage{enumitem}
 \usepackage{caption}
+\usepackage{tikz}
+\usepackage{pgfplots}
 \usepackage[backend=biber,style=apa,sorting=nyt]{biblatex}
 \DeclareLanguageMapping{american}{american-apa}
 \addbibresource{references.bib}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,calc}
+\pgfplotsset{compat=1.18}
 
 \onehalfspacing
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.6em}
 \setlength{\LTpre}{0pt}
 \setlength{\LTpost}{1em}
+\emergencystretch=2em
 \hypersetup{
   colorlinks=true,
   linkcolor=black,
@@ -48,11 +55,13 @@ Social science is commonly organized around a methodological contrast between qu
 
 Social science has long been organized around a familiar methodological contrast. On one side are qualitative approaches that interpret meaning, context, lived experience, discourse, and historical sequence. On the other side are quantitative approaches that measure variables, estimate relationships, and infer effects from observed or experimental data. The distinction has always been imperfect, but it remains powerful in training, journal classification, research design, and debates about evidence.
 
-That vocabulary has become increasingly strained. Computational social science expanded the scale and granularity of social data, especially through digital traces, online platforms, and large-scale behavioral records \parencite{lazer2009computational,salganik2018bit}. At the same time, agent-based modeling (ABM), artificial societies, and digital-twin approaches have continued to develop traditions of constructing executable worlds rather than merely analyzing existing observations \parencite{epstein1996growing,gilbert2005simulation,nasem2024digitaltwins}. More recently, large language models (LLMs) have widened the design space of artificial agents by enabling agents to converse, remember, summarize, role-play, and condition behavior on natural-language descriptions \parencite{park2023generative,wang2023survey}.
+That vocabulary has become increasingly strained. Computational social science expanded the scale and granularity of social data, especially through digital traces, online platforms, and large-scale behavioral records \parencite{lazer2009computational,salganik2018bit}. The broader computational turn also encouraged explicit reflection on how complex-systems modeling might reorganize social inquiry \parencite{conte2012manifesto}. At the same time, agent-based modeling (ABM), artificial societies, and digital-twin approaches have continued to develop traditions of constructing executable worlds rather than merely analyzing existing observations \parencite{epstein1996growing,gilbert2005simulation,nasem2024digitaltwins}. More recently, large language models (LLMs) have widened the design space of artificial agents by enabling agents to converse, remember, summarize, role-play, and condition behavior on natural-language descriptions \parencite{park2023generative,wang2023survey}.
 
 This convergence does not mean that simulation is suddenly new. Social simulation has decades of history, from Schelling's segregation model and Axelrod's work on cooperation to Epstein's program of generative social science \parencite{axelrod1997advancing,epstein1999generative,schelling1971dynamic}. The more defensible claim is narrower: AI, especially LLM-based agents, changes the expressive capacity, accessibility, and epistemic visibility of simulation in social research. As a result, simulation is increasingly plausible as a general methodological paradigm rather than merely a technical branch of quantitative modeling.
 
 This article develops that argument through the framework of \emph{Constructive Social Simulation} (CSS). CSS defines simulation as a constructive methodology in which researchers build an artificial social world, specify agents, environments, and mechanisms, run the world under explicit assumptions, and assess whether the resulting dynamics generate theoretically or empirically relevant patterns. The central claim is not that simulation replaces qualitative and quantitative work. It is that social inquiry is better understood as comprising three methodological logics: interpretation, estimation, and construction.
+
+This is a methodological framework article rather than a benchmark paper or proof-of-concept system report. Its purpose is to clarify how LLM-augmented social simulation should be conceptualized, distinguished from adjacent practices, and evaluated in a way that is legible to the social simulation community. For a journal such as \emph{Journal of Artificial Societies and Social Simulation}, the relevant question is not whether LLMs produce impressive dialogue, but whether they can be integrated into artificial societies with sufficient theoretical discipline, empirical grounding, and auditability to support serious social-scientific use.
 
 The article is organized around three research questions:
 
@@ -82,10 +91,44 @@ Simulation is less about calculating society from a distance than about construc
 
 That is why CSS treats the familiar arts/science/engineering analogy only as a heuristic. Qualitative inquiry resembles the arts insofar as it reconstructs meaning from within social life. Quantitative inquiry resembles science insofar as it seeks measurement, estimation, and inferential discipline. Simulation resembles engineering insofar as it assembles components into a functioning system and learns through design, testing, and failure. The analogy is not hierarchical. It clarifies difference in epistemic posture, not superiority.
 
-Table~\ref{tab:method-comparison} formalizes the contrast.
+Figure~\ref{fig:triad} sketches the relationship among the three methodological logics, and Table~\ref{tab:method-comparison} formalizes the contrast.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  box/.style={draw, rounded corners=3pt, align=center, minimum width=3.2cm, minimum height=2.2cm, inner sep=6pt, fill=black!3},
+  css/.style={draw, rounded corners=3pt, align=center, minimum width=3.0cm, minimum height=0.95cm, inner sep=4pt, fill=black!12},
+  >=Latex
+]
+\node[box] (interp) {\textbf{Interpretation}\\[0.35em]
+Meaning\\
+Context\\
+Discourse\\
+History};
+\node[box, right=1.45cm of interp] (estim) {\textbf{Estimation}\\[0.35em]
+Measurement\\
+Association\\
+Causal inference\\
+Prediction};
+\node[box, right=1.45cm of estim] (construct) {\textbf{Construction}\\[0.35em]
+Artificial worlds\\
+Mechanisms\\
+Emergence\\
+Counterfactuals};
+\node[css, below=1.35cm of construct] (cssbox) {\textbf{Constructive Social Simulation}};
+\draw[-Latex, thick] (interp.south east) .. controls ($(interp.south east)+(0.25,-1.0)$) and ($(cssbox.west)+(-0.5,0.1)$) .. (cssbox.west);
+\draw[-Latex, thick] (estim.south) -- ++(0,-0.7) -| (cssbox.north);
+\draw[-Latex, thick] (construct.south) -- (cssbox.north);
+\draw[densely dashed, thick] (interp.east) -- node[above, font=\scriptsize, align=center] {contextual inputs\\to measurement} (estim.west);
+\draw[densely dashed, thick] (estim.east) -- node[above, font=\scriptsize, align=center] {calibration and\\benchmarking} (construct.west);
+\end{tikzpicture}
+\caption{Three methodological logics in social inquiry: interpretation, estimation, and construction. CSS belongs primarily to the logic of construction, while drawing on interpretive inputs for meaning and quantitative inputs for calibration, benchmarking, and comparison.}
+\label{fig:triad}
+\end{figure}
 
 {\small
-\begin{longtable}{@{}p{0.16\textwidth}p{0.24\textwidth}p{0.24\textwidth}p{0.28\textwidth}@{}}
+\begin{longtable}{@{}L{0.16\textwidth}L{0.24\textwidth}L{0.24\textwidth}L{0.28\textwidth}@{}}
 \caption{Comparison of qualitative, quantitative, and simulation methods across core dimensions.}\label{tab:method-comparison}\\
 \toprule
 \textbf{Dimension} & \textbf{Qualitative method} & \textbf{Quantitative method} & \textbf{Simulation method (CSS)} \\
@@ -119,6 +162,8 @@ The closest antecedent is \emph{agent-based modeling}. Schelling's segregation m
 
 This tradition was consolidated by broader methodological work in computational sociology and ABM. \textcite{macy2002factors} described the move ``from factors to actors,'' emphasizing heterogeneous agents, local interaction, and emergence. \textcite{gilbert2005simulation}, \textcite{wilensky2015introduction}, and \textcite{railsback2019agent} all contributed to the institutionalization of agent-based work as a distinct modeling practice across social and ecological domains. \textcite{hedstrom2010causal} linked such modeling to mechanism-based explanation in the social sciences.
 
+ABM is not, however, the only constructive lineage relevant to CSS. Broader simulation traditions, including system dynamics and engineering-oriented modeling and simulation, also study social processes through executable models rather than through direct estimation alone \parencite{sterman2000business,macal2016everything}. CSS should therefore be understood as a higher-order methodological reframing that includes, but does not collapse into, ABM. What unifies these traditions is not a single ontology, but a shared commitment to building artificial process models as instruments of inquiry.
+
 At the same time, \emph{computational social science} developed largely around data-intensive analysis. \textcite{lazer2009computational} framed the field in terms of unprecedented behavioral data and computational power. \textcite{salganik2018bit} similarly emphasized the transformation of social research through digital experiments, traces, and large-scale online behavior. That tradition is indispensable, but its center of gravity is different. Computational social science is often strongest when it leverages new forms of observed data for measurement, prediction, or causal inference. CSS is strongest when it constructs synthetic social environments to examine whether theoretically specified processes can run.
 
 Related traditions also matter. \emph{Synthetic populations} are built by matching demographic or behavioral distributions, often to support policy modeling or survey-based simulation. \emph{Digital twins} aim at virtual counterparts linked to real systems through updating data streams and feedback loops \parencite{nasem2024digitaltwins}. \emph{Multi-agent systems} in artificial intelligence often emphasize autonomous coordination, planning, and task performance rather than social explanation. CSS overlaps with all of these, but is not reducible to any one of them.
@@ -136,6 +181,8 @@ The answer is not that LLMs suddenly solve social simulation. They do not. The m
 Before LLMs, many ABMs represented cognition through comparatively thin rules: utility functions, thresholds, heuristics, reinforcement updates, diffusion rules, or simple behavioral scripts. These approaches remain valuable, especially when clarity and control matter more than behavioral richness. But they often struggle when the phenomenon under study depends heavily on language, narrative, role performance, or interpretive ambiguity.
 
 \textcite{park2023generative} showed that agents equipped with memory retrieval, reflection, and planning can produce socially coherent behavior in a shared environment. \textcite{wang2023survey} synthesize a rapidly growing literature in which LLMs are embedded in agentic architectures that combine language generation with goal pursuit, environment perception, tool use, and memory. \textcite{argyle2023out} go further in a social-science direction by showing that conditioned language models can reproduce certain distributional patterns in public-opinion data. \textcite{horton2023large} describe LLMs as ``simulated economic agents,'' highlighting their use as configurable behavioral surrogates under controlled scenario conditions.
+
+These studies also reveal an important distinction that CSS makes explicit. A synthetic respondent or simulated economic agent can be useful for approximating distributions of answers or choices under fixed prompts, but that alone does not amount to a constructive social simulation. CSS begins when agents persist across time, interact with one another, operate inside a structured environment, and generate outcomes that can be evaluated at both the micro and macro levels. In other words, single-turn response mimicry and world-based social simulation are related but not equivalent enterprises.
 
 These developments matter for at least four reasons.
 
@@ -183,12 +230,16 @@ Outputs must be assessed against the model's purpose. Relevant checks include se
 
 \subsection{Audit and Transparency Layer}
 
-Because LLM-based simulations are unusually sensitive to hidden choices, documentation must include prompts, model versions, seeds where available, temperature or equivalent sampling settings, memory design, intervention schedule, input data sources, and known failure cases.
+Because LLM-based simulations are unusually sensitive to hidden choices, documentation must include prompts, model versions, seeds where available, temperature or equivalent sampling settings, memory design, intervention schedule, input data sources, and known failure cases. This requirement is continuous with broader literatures on model transparency and validation, even if LLMs introduce new sources of opacity \parencite{eddy2012model}.
 
-Table~\ref{tab:css-layers} summarizes the framework.
+\subsection{Relationship to Existing Reporting Standards}
+
+CSS is not intended to replace existing reporting protocols. For JASSS and related venues, the ODD protocol remains the clearest standard for describing a model's purpose, entities, process logic, and design concepts \parencite{grimm2020odd}. TRACE remains useful for documenting how a model was developed, tested, and analyzed \parencite{grimm2014trace}. CSS should instead be read as a layer above these standards: it identifies what additional information becomes necessary when agent cognition depends partly on prompt-based language models, including role specification, state persistence, model-version disclosure, and prompt-sensitive robustness checks. In practical terms, a publishable CSS study should normally be describable in ODD-like form, auditable in a TRACE-like spirit, and explicit about which parts of cognition are rule-based, learned, or hybrid.
+
+Figure~\ref{fig:css-architecture} indicates how these layers fit together, while Table~\ref{tab:css-layers} summarizes the framework.
 
 {\small
-\begin{longtable}{@{}p{0.22\textwidth}p{0.38\textwidth}p{0.30\textwidth}@{}}
+\begin{longtable}{@{}L{0.22\textwidth}L{0.38\textwidth}L{0.30\textwidth}@{}}
 \caption{Core components of the Constructive Social Simulation framework.}\label{tab:css-layers}\\
 \toprule
 \textbf{CSS layer} & \textbf{Core elements} & \textbf{Key design question} \\
@@ -211,9 +262,50 @@ Audit and transparency & Prompts, model version, seeds, logs, hyperparameters, e
 
 CSS also requires clear distinctions from adjacent constructs.
 
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  layer/.style={draw, rounded corners=3pt, minimum width=4.0cm, minimum height=0.95cm, align=center, fill=black!4},
+  core/.style={draw, rounded corners=3pt, minimum width=4.0cm, minimum height=1.05cm, align=center, fill=black!12},
+  evidence/.style={draw, rounded corners=3pt, minimum width=3.8cm, minimum height=1.15cm, align=center, fill=black!8},
+  >=Latex
+]
+\node[evidence] (qual) at (-5.0,2.7) {\textbf{Qualitative evidence}\\Interviews, ethnography,\\curriculum discourse, history};
+\node[evidence] (quant) at (5.0,2.7) {\textbf{Quantitative evidence}\\Surveys, administrative data,\\behavioral traces, distributions};
+
+\node[layer] (agent) at (0,4.1) {\textbf{Agent layer}};
+\node[layer] (env) at (0,2.9) {\textbf{Environment layer}};
+\node[layer] (interact) at (0,1.7) {\textbf{Interaction layer}};
+\node[core] (cog) at (0,0.35) {\textbf{Cognition layer}\\LLM prompting, memory, reflection, planning};
+\node[layer] (data) at (0,-1.05) {\textbf{Data and calibration layer}};
+\node[layer] (eval) at (0,-2.25) {\textbf{Evaluation layer}};
+\node[layer] (audit) at (0,-3.45) {\textbf{Audit and transparency layer}};
+
+\node[draw, dashed, rounded corners=5pt, fit=(agent)(env)(interact)(cog), inner sep=8pt, label={[font=\small]above:\textbf{Social world design}}] {};
+\node[draw, dashed, rounded corners=5pt, fit=(data)(eval)(audit), inner sep=8pt, label={[font=\small]below:\textbf{Empirical discipline and validation}}] {};
+
+\draw[-Latex, thick] (agent) -- (env);
+\draw[-Latex, thick] (env) -- (interact);
+\draw[-Latex, thick] (interact) -- (cog);
+\draw[-Latex, thick] (cog) -- (data);
+\draw[-Latex, thick] (data) -- (eval);
+\draw[-Latex, thick] (eval) -- (audit);
+
+\draw[-Latex, thick] (qual.east) -- ++(1.7,0) |- (agent.west);
+\draw[-Latex, thick] (qual.east) -- ++(1.7,0) |- (cog.west);
+\draw[-Latex, thick] (quant.west) -- ++(-1.7,0) |- (data.east);
+\draw[-Latex, thick] (quant.west) -- ++(-1.7,0) |- (eval.east);
+\draw[-Latex, thick] (audit.west) .. controls +(-2.1,-0.6) and +(-2.1,0.6) .. (qual.south);
+\draw[-Latex, thick] (audit.east) .. controls +(2.1,-0.6) and +(2.1,0.6) .. (quant.south);
+\end{tikzpicture}
+\caption{Conceptual architecture of Constructive Social Simulation. Qualitative and quantitative evidence enter both model design and model evaluation rather than serving only as post hoc interpretation. The cognition layer indicates where LLM-based components can be embedded within a broader ABM-style architecture.}
+\label{fig:css-architecture}
+\end{figure}
+
 {\small
-\begin{longtable}{@{}p{0.17\textwidth}p{0.17\textwidth}p{0.19\textwidth}p{0.19\textwidth}p{0.20\textwidth}@{}}
-\caption{Distinguishing ABM, LLM-based agents, synthetic populations, digital twins, and CSS.}\label{tab:adjacent-approaches}\\
+\begin{longtable}{@{}L{0.15\textwidth}L{0.16\textwidth}L{0.18\textwidth}L{0.18\textwidth}L{0.23\textwidth}@{}}
+\caption{Distinguishing ABM, LLM-based agents, synthetic populations, digital twins, computational social science, and CSS.}\label{tab:adjacent-approaches}\\
 \toprule
 \textbf{Approach} & \textbf{Core feature} & \textbf{Typical strength} & \textbf{Key limitation} & \textbf{Relation to CSS} \\
 \midrule
@@ -227,6 +319,7 @@ LLM-based agents & Natural-language cognition and role-conditioned behavior & So
 Synthetic populations & Population generation matching target distributions & Demographic realism at initialization & Often weak on interaction dynamics & Input layer, not sufficient alone \\
 Digital twins & Virtual counterpart linked to real system data & Operational updating and scenario testing & High data and infrastructure demands & High-fidelity variant when social purpose is explanatory \\
 Computational social science & Data-intensive study of social processes & Scale, measurement, prediction & Often centered on observed traces rather than constructed worlds & Neighboring field; CSS is one methodological branch within it \\
+Constructive Social Simulation & Framework for building and validating artificial social worlds & Integrates theory, data, interaction, and executable mechanism design & High documentation and validation burden; risk of false realism if poorly audited & Focal framework of this article \\
 \bottomrule
 \end{longtable}
 }
@@ -320,14 +413,64 @@ Validation would move in stages. Conceptual validity would ask whether political
 
 The point of the example is not that education is uniquely suited to CSS. It is that language-rich, institutionally structured, ethically difficult-to-experiment-on domains are precisely where constructive social simulation may be most useful.
 
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\small,
+  node distance=0.9cm and 1.05cm,
+  box/.style={draw, rounded corners=3pt, minimum width=3.2cm, minimum height=0.95cm, align=center, fill=black!4},
+  io/.style={draw, rounded corners=3pt, minimum width=3.7cm, minimum height=1.05cm, align=center, fill=black!8},
+  >=Latex
+]
+\node[io] (inputs) {\textbf{Inputs}\\Qualitative evidence\\Curriculum and textbook materials\\Survey and administrative data};
+\node[box, below=of inputs] (init) {\textbf{Agent initialization}\\Profiles, priors, trust, network ties};
+\node[box, below left=1.25cm and 1.25cm of init] (school) {\textbf{Classroom and school environment}\\Rules, tracks, institutional setting};
+\node[box, below=1.25cm of init] (exposure) {\textbf{Textbook exposure}\\Lesson sequence and framing};
+\node[box, below right=1.25cm and 1.25cm of init] (interaction) {\textbf{Peer, teacher, and family interaction}\\Discussion, reinforcement, dissent};
+\node[box, below=2.15cm of exposure] (update) {\textbf{Belief updating}\\Memory, interpretation, reflection};
+\node[box, below left=1.2cm and 1.25cm of update] (outputs) {\textbf{Outputs}\\Attitude trajectories\\Distributional outcomes};
+\node[box, below right=1.2cm and 1.25cm of update] (validation) {\textbf{Validation checks}\\Calibration, robustness, external alignment};
+
+\draw[-Latex, thick] (inputs) -- (init);
+\draw[-Latex, thick] (init) -- (school);
+\draw[-Latex, thick] (init) -- (exposure);
+\draw[-Latex, thick] (init) -- (interaction);
+\draw[-Latex, thick] (school) -- (update);
+\draw[-Latex, thick] (exposure) -- (update);
+\draw[-Latex, thick] (interaction) -- (update);
+\draw[-Latex, thick] (update) -- (outputs);
+\draw[-Latex, thick] (update) -- (validation);
+\draw[-Latex, thick] (validation.west) .. controls +(-1.6,0.3) and +(1.7,-0.2) .. (inputs.east);
+\end{tikzpicture}%
+}
+\caption{Research-design workflow for the education and political socialization case. The figure shows how qualitative evidence, curriculum materials, and quantitative data feed agent initialization, environmental design, interaction processes, output generation, and validation. It is a workflow schema for a CSS study rather than a claim that the present article has completed a full empirical implementation.}
+\label{fig:education-workflow}
+\end{figure}
+
+\subsection{A Stylized Quantitative Illustration}
+
+Figure~\ref{fig:css-sensitivity} adds a deliberately simple quantitative illustration for the education and political socialization case. The figure is produced by a transparent toy simulation with a fixed random seed and is included to show the type of auditable output that a CSS design can generate when peer influence, curricular exposure, and agent stubbornness are made operational. The model is intentionally stylized: a treatment subgroup receives stronger curriculum exposure, agents update attitudes through repeated classroom interaction, and the reported outcome is the mean treatment-minus-control attitude shift under different assumptions about peer influence and stubbornness.
+
+This illustration is not empirical validation. It does not use calibrated student-level data, and it is not offered as evidence about actual classrooms. Its purpose is narrower: to demonstrate how a CSS study can expose its assumptions, generate sensitivity results, and make robustness questions visible before stronger empirical claims are attempted.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{figures/css_sensitivity_illustration.pdf}
+\caption{Stylized sensitivity analysis for an education-based CSS model. The figure illustrates how simulated treatment-minus-control attitude change varies under different assumptions about peer influence and agent stubbornness. The results are generated from a transparent toy model and should be read as a methodological illustration rather than empirical evidence.}
+\label{fig:css-sensitivity}
+\end{figure}
+
 \section{From Plausibility to Validity: A Validation Ladder for LLM-Based Social Simulation}
 
-Validation is the decisive issue for CSS. The fact that a model can generate a recognizable pattern does not show that the real world generated it through the same mechanism. ABM scholars have long recognized this challenge, and there is no universal validation recipe \parencite{collins2024validation,grimm2020odd,tenbroeke2016sensitivity}. LLM-based simulation intensifies rather than eliminates the problem.
+Validation is the decisive issue for CSS. The fact that a model can generate a recognizable pattern does not show that the real world generated it through the same mechanism. ABM scholars have long recognized this challenge, and there is no universal validation recipe \parencite{windrum2007empirical,moss2008alternative,collins2024validation,grimm2020odd,tenbroeke2016sensitivity}. LLM-based simulation intensifies rather than eliminates the problem.
+
+The validation literature already offers a repertoire rather than a single test. Docking or alignment compares a new model to an established one to determine whether outputs are identical, distributionally similar, or at least relationally comparable \parencite{axtell1996aligning}. Empirical validation compares simulated traces to historical or observational data and forces the modeler to specify what level of correspondence is actually being claimed \parencite{windrum2007empirical,moss2008alternative}. Sensitivity analysis and protocol-driven reporting reduce the risk that results are artifacts of arbitrary design choices \parencite{klugl2008validation,grimm2014trace,grimm2020odd}. CSS does not supersede these practices; it organizes them for settings in which part of the agent architecture is implemented through LLM-based cognition.
 
 The most useful response is not to search for a single test, but to adopt a validation ladder. Each rung addresses a different source of epistemic risk.
 
 {\small
-\begin{longtable}{@{}p{0.22\textwidth}p{0.33\textwidth}p{0.35\textwidth}@{}}
+\begin{longtable}{@{}L{0.22\textwidth}L{0.33\textwidth}L{0.35\textwidth}@{}}
 \caption{Validation ladder for LLM-based social simulation.}\label{tab:validation-ladder}\\
 \toprule
 \textbf{Validation rung} & \textbf{Guiding question} & \textbf{Typical evidence} \\
@@ -361,6 +504,8 @@ This rung is especially important in LLM-based systems. The question is not whet
 
 Calibration aligns the simulation with known empirical conditions. This does not require data for every component, but it does require discipline where data exist. Distributions of student attitudes, school segregation, media use, or complaint frequencies should not be invented casually if defensible sources are available.
 
+The addition of graphs or simulated summary statistics does not automatically satisfy this requirement. A CSS model can generate polished quantitative output while remaining conceptually weak, empirically unconstrained, or behaviorally implausible. False quantification is therefore a real risk: numerical curves, heatmaps, or aggregate distributions may suggest evidential strength that the model has not yet earned. Visual outputs should be treated as part of the validation problem, not as substitutes for it.
+
 \subsection{Internal Robustness}
 
 Robustness is critical because LLM simulations are unusually sensitive to implementation details. Researchers should vary prompts, temperatures or equivalent sampling controls, memory window design, model versions, and belief-update modules. If an important result disappears when the system prompt changes modestly, the claim is weak. If it survives architecture changes, confidence increases.
@@ -383,7 +528,7 @@ Taken together, the ladder implies that simulation outputs should be written as 
 
 The distinctive epistemic contribution of CSS is \emph{generative explanation}. Following \textcite{epstein1999generative}, a model explains by showing how a macro-level phenomenon can be produced from specified lower-level processes. This differs from both interpretive understanding and statistical estimation. It is especially valuable when feedback, heterogeneity, nonlinearity, and interaction make social outcomes difficult to infer from isolated coefficients or single-case narratives.
 
-But generative explanation is not the same as empirical confirmation. A successful simulation shows possibility under assumptions; it does not by itself establish that the real world works that way. The more complex the phenomenon, the easier it is for different mechanisms to generate superficially similar aggregate patterns. That is why CSS must be tied to empirical discipline and comparison.
+But generative explanation is not the same as empirical confirmation. A successful simulation shows possibility under assumptions; it does not by itself establish that the real world works that way. The more complex the phenomenon, the easier it is for different mechanisms to generate superficially similar aggregate patterns. That is why CSS must be tied to empirical discipline and comparison. It is also why explanatory adequacy and predictive performance should not be collapsed into a single criterion \parencite{shmueli2010explain}. A simulation may be theoretically illuminating while weakly predictive, or predictively useful while opaque about mechanism; both cases require explicit qualification.
 
 The philosophy of science literature on models is useful here. Models are mediators between theory and world, not mirrors of reality \parencite{morgan1999models}. Their epistemic value depends on what they are built to do, how they are evaluated, and how cautiously their claims are interpreted. In this sense, CSS is best viewed as an artificial laboratory for exploring counterfactuals, testing mechanism coherence, and identifying plausible scenario spaces.
 

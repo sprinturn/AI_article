@@ -110,6 +110,54 @@
       \field{pages}{16\bibrangedash 22}
       \range{pages}{7}
     \endentry
+    \entry{axtell1996aligning}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=72317533179c1028e7345021728f7612}{%
+           family={Axtell},
+           familyi={A\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e46fddf6d412d66cae997840c9ba5f34}{%
+           family={Axelrod},
+           familyi={A\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ac29b1adefc5d4d182dabb3ee146a662}{%
+           family={Epstein},
+           familyi={E\bibinitperiod},
+           given={Joshua\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96054330445518b28d793fbf550a0611}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={Michael\bibnamedelima D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d8dbf4789db28733eda60a934adf9ab3}
+      \strng{fullhash}{d6bdd33b803c3f38785d5d6fc9ea306f}
+      \strng{bibnamehash}{d6bdd33b803c3f38785d5d6fc9ea306f}
+      \strng{authorbibnamehash}{d6bdd33b803c3f38785d5d6fc9ea306f}
+      \strng{authornamehash}{d8dbf4789db28733eda60a934adf9ab3}
+      \strng{authorfullhash}{d6bdd33b803c3f38785d5d6fc9ea306f}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computational \& Mathematical Organization Theory}
+      \field{number}{2}
+      \field{title}{Aligning Simulation Models: A Case Study and Results}
+      \field{volume}{1}
+      \field{year}{1996}
+      \field{pages}{123\bibrangedash 141}
+      \range{pages}{19}
+    \endentry
     \entry{barocas2016big}{article}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=cb55e045fbd37698b0b60a60b567ab83}{%
@@ -274,22 +322,32 @@
       \endverb
     \endentry
     \entry{collins2024validation}{article}{}
-      \true{moreauthor}
-      \true{morelabelname}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=552a80ccb901f13e8efc2b9155309c1a}{%
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=dbd31d05c6facdb22147b6f9c0231b01}{%
            family={Collins},
            familyi={C\bibinitperiod},
-           given={A.},
+           given={Andrew},
            giveni={A\bibinitperiod},
            givenun=0}}%
+        {{un=0,uniquepart=base,hash=9620117be64e2069873d66d82d4ca004}{%
+           family={Koehler},
+           familyi={K\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31581d05b7685adfa6a19591a955d6a4}{%
+           family={Lynch},
+           familyi={L\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{fullhash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{bibnamehash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{authorbibnamehash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{authornamehash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{authorfullhash}{b4eea5ddad34f5ea5668a768f0f21dd2}
+      \strng{namehash}{f04ef97a1b5e3e4e84527bbdf1fc9cda}
+      \strng{fullhash}{65248f93fba13e94d5881713fdb634ca}
+      \strng{bibnamehash}{65248f93fba13e94d5881713fdb634ca}
+      \strng{authorbibnamehash}{65248f93fba13e94d5881713fdb634ca}
+      \strng{authornamehash}{f04ef97a1b5e3e4e84527bbdf1fc9cda}
+      \strng{authorfullhash}{65248f93fba13e94d5881713fdb634ca}
       \field{sortinit}{C}
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{extradatescope}{labelyear}
@@ -306,6 +364,173 @@
       \verb{doi}
       \verb 10.18564/jasss.5258
       \endverb
+    \endentry
+    \entry{conte2012manifesto}{article}{}
+      \name{author}{14}{}{%
+        {{un=0,uniquepart=base,hash=50ec2260a3a7e3986b7e335438fa7706}{%
+           family={Conte},
+           familyi={C\bibinitperiod},
+           given={Rosaria},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f06f662cc6ff7378a1c28613c4cb8c5}{%
+           family={Gilbert},
+           familyi={G\bibinitperiod},
+           given={Nigel},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1b755f1d4bc7049a73df0f4a4c6999b1}{%
+           family={Bonelli},
+           familyi={B\bibinitperiod},
+           given={Giorgia},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7c21e45f72483189a9a452862c8378bc}{%
+           family={Cioffi-Revilla},
+           familyi={C\bibinithyphendelim R\bibinitperiod},
+           given={Claudio},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d2fab89b3beda9cbddabaa3c50947ee6}{%
+           family={Deffuant},
+           familyi={D\bibinitperiod},
+           given={Guillaume},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ed0a0297e5b7b46ff549ae8f1494c6ee}{%
+           family={Kertész},
+           familyi={K\bibinitperiod},
+           given={János},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7144c0bfd01cbf1afe3f7fd7b9650abe}{%
+           family={Loreto},
+           familyi={L\bibinitperiod},
+           given={Vittorio},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=988e88aff324d475e63d41281c684ecd}{%
+           family={Moat},
+           familyi={M\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=debc8063a11c06aed7ab4b618c6a9bd5}{%
+           family={Nadal},
+           familyi={N\bibinitperiod},
+           given={Jean-Philippe},
+           giveni={J\bibinithyphendelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cde73c53ce0a6dd8e5cc9eaccf397ba7}{%
+           family={Sanchez},
+           familyi={S\bibinitperiod},
+           given={Angel},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aec78a6f897bf435ba57d958cec89bed}{%
+           family={Nowak},
+           familyi={N\bibinitperiod},
+           given={Andrzej},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=20b231e6594fb90b80cc3127eac084d7}{%
+           family={Flache},
+           familyi={F\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6fc367b65e90b5c13537b916f8a401e4}{%
+           family={San\bibnamedelima Miguel},
+           familyi={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Maxi},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6f85b2d8868cd1e16ae5c55cf158b6ce}{%
+           family={Helbing},
+           familyi={H\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9d207f0143803c927dcd912a87ce9052}
+      \strng{fullhash}{bb17f2987ac67150879049a31558d91d}
+      \strng{bibnamehash}{bb17f2987ac67150879049a31558d91d}
+      \strng{authorbibnamehash}{bb17f2987ac67150879049a31558d91d}
+      \strng{authornamehash}{9d207f0143803c927dcd912a87ce9052}
+      \strng{authorfullhash}{bb17f2987ac67150879049a31558d91d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The European Physical Journal Special Topics}
+      \field{title}{Manifesto of Computational Social Science}
+      \field{volume}{214}
+      \field{year}{2012}
+      \field{pages}{325\bibrangedash 346}
+      \range{pages}{22}
+    \endentry
+    \entry{eddy2012model}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=bcd3c38de89171136aed94d4a21d8063}{%
+           family={Eddy},
+           familyi={E\bibinitperiod},
+           given={David\bibnamedelima M.},
+           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8d179cc95fb476c551669dff07d0b77}{%
+           family={Hollingworth},
+           familyi={H\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d0bc5316632894f6ea12224fc40498ce}{%
+           family={Caro},
+           familyi={C\bibinitperiod},
+           given={Jaime\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c54671f15f2ff56471d3846f59867524}{%
+           family={Tsevat},
+           familyi={T\bibinitperiod},
+           given={Joel},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=95d8dc03e392e462d4c063b7f9115926}{%
+           family={McDonald},
+           familyi={M\bibinitperiod},
+           given={Kathleen\bibnamedelima M.},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f21500aa16972b9fa6d4d3d2d6387100}{%
+           family={Wong},
+           familyi={W\bibinitperiod},
+           given={John\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2729e444bca1657a177e14fe6b609267}
+      \strng{fullhash}{21687d84cbcbf4e938dd05ce5bc09a96}
+      \strng{bibnamehash}{21687d84cbcbf4e938dd05ce5bc09a96}
+      \strng{authorbibnamehash}{21687d84cbcbf4e938dd05ce5bc09a96}
+      \strng{authornamehash}{2729e444bca1657a177e14fe6b609267}
+      \strng{authorfullhash}{21687d84cbcbf4e938dd05ce5bc09a96}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Medical Decision Making}
+      \field{number}{5}
+      \field{title}{Model Transparency and Validation: A Report of the {ISPOR-SMDM} Modeling Good Research Practices Task Force-7}
+      \field{volume}{32}
+      \field{year}{2012}
+      \field{pages}{733\bibrangedash 743}
+      \range{pages}{11}
     \endentry
     \entry{epstein1999generative}{article}{}
       \name{author}{1}{}{%
@@ -405,6 +630,102 @@
       \field{edition}{2}
       \field{title}{Simulation for the Social Scientist}
       \field{year}{2005}
+    \endentry
+    \entry{grimm2014trace}{article}{}
+      \name{author}{12}{}{%
+        {{un=0,uniquepart=base,hash=1afed3b8eacb2219efb8bbe1f6581962}{%
+           family={Grimm},
+           familyi={G\bibinitperiod},
+           given={Volker},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b06ea0f3f92f132cc4b0c70439d5427f}{%
+           family={Augusiak},
+           familyi={A\bibinitperiod},
+           given={Jakub},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=89eee752da426b2a83973f26ca8511da}{%
+           family={Focks},
+           familyi={F\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd1f33a55f09f42c57ae717ff0cd0c2f}{%
+           family={Frank},
+           familyi={F\bibinitperiod},
+           given={Britta\bibnamedelima M.},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a037e579c3a51a246f563c9dfe071cce}{%
+           family={Gabsi},
+           familyi={G\bibinitperiod},
+           given={Fadwa},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f35513baf0206c0d8b07d8468ca76c3e}{%
+           family={Johnston},
+           familyi={J\bibinitperiod},
+           given={Alison\bibnamedelimb S.\bibnamedelimi A.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09896aa5fbccc018f8f5276bd3c2cc51}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Chao},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0213d3229808fa487b8f878e84fe19a2}{%
+           family={Martin},
+           familyi={M\bibinitperiod},
+           given={Bret\bibnamedelima T.},
+           giveni={B\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d55b3c56c6a0cd10821dde680222d1ad}{%
+           family={Meli},
+           familyi={M\bibinitperiod},
+           given={Mattia},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f003e3c1ba182dbadc656d0deaadc00}{%
+           family={Radchuk},
+           familyi={R\bibinitperiod},
+           given={Viktoriia},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0eaf19c51dc6588d73b75366bdb236cb}{%
+           family={Thorbek},
+           familyi={T\bibinitperiod},
+           given={Pernille},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f57cb4e96e0868ea82e800df4a0f0fe}{%
+           family={Railsback},
+           familyi={R\bibinitperiod},
+           given={Steven\bibnamedelima F.},
+           giveni={S\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{34a4de0c97c67c80ceb4801a22916c07}
+      \strng{fullhash}{dea70b9126b835af1caa6facb06eb348}
+      \strng{bibnamehash}{dea70b9126b835af1caa6facb06eb348}
+      \strng{authorbibnamehash}{dea70b9126b835af1caa6facb06eb348}
+      \strng{authornamehash}{34a4de0c97c67c80ceb4801a22916c07}
+      \strng{authorfullhash}{dea70b9126b835af1caa6facb06eb348}
+      \field{extraname}{1}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Ecological Modelling}
+      \field{title}{Towards Better Modelling and Decision Support: Documenting Model Development, Testing, and Analysis Using {TRACE}}
+      \field{volume}{280}
+      \field{year}{2014}
+      \field{pages}{129\bibrangedash 139}
+      \range{pages}{11}
     \endentry
     \entry{grimm2020odd}{article}{}
       \name{author}{19}{}{%
@@ -529,6 +850,7 @@
       \strng{authorbibnamehash}{d8bbfa9797027eac298b23d51af459f7}
       \strng{authornamehash}{34a4de0c97c67c80ceb4801a22916c07}
       \strng{authorfullhash}{d8bbfa9797027eac298b23d51af459f7}
+      \field{extraname}{2}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -627,6 +949,37 @@
       \field{year}{2023}
       \verb{doi}
       \verb 10.3386/w31122
+      \endverb
+    \endentry
+    \entry{klugl2008validation}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cb61b3eb11b469396695513b3a6d6c20}{%
+           family={Klügl},
+           familyi={K\bibinitperiod},
+           given={Franziska},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{fullhash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{bibnamehash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{authorbibnamehash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{authornamehash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{authorfullhash}{cb61b3eb11b469396695513b3a6d6c20}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 2008 {ACM} Symposium on Applied Computing}
+      \field{title}{A Validation Methodology for Agent-Based Simulations}
+      \field{year}{2008}
+      \field{pages}{39\bibrangedash 43}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1145/1363686.1363696
       \endverb
     \endentry
     \entry{lazer2009computational}{article}{}
@@ -746,6 +1099,39 @@
       \verb 10.1126/science.1167742
       \endverb
     \endentry
+    \entry{macal2016everything}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d977b12a90e41da3c0d4291dfc3d53fd}{%
+           family={Macal},
+           familyi={M\bibinitperiod},
+           given={Charles\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{fullhash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{bibnamehash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{authorbibnamehash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{authornamehash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{authorfullhash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Simulation}
+      \field{number}{2}
+      \field{title}{Everything You Need to Know About Agent-Based Modelling and Simulation}
+      \field{volume}{10}
+      \field{year}{2016}
+      \field{pages}{144\bibrangedash 156}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1057/jos.2016.7
+      \endverb
+    \endentry
     \entry{macy2002factors}{article}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=1a631615457be49b4c647d992c07a139}{%
@@ -814,6 +1200,41 @@
       \field{labeltitlesource}{title}
       \field{title}{Models as Mediators: Perspectives on Natural and Social Science}
       \field{year}{1999}
+    \endentry
+    \entry{moss2008alternative}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3cc0d3833bd24fbf768667245b79ae7d}{%
+           family={Moss},
+           familyi={M\bibinitperiod},
+           given={Scott},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{fullhash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{bibnamehash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{authorbibnamehash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{authornamehash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{authorfullhash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{5}
+      \field{journaltitle}{Journal of Artificial Societies and Social Simulation}
+      \field{number}{1}
+      \field{title}{Alternative Approaches to the Empirical Validation of Agent-Based Models}
+      \field{volume}{11}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://www.jasss.org/11/1/5.html
+      \endverb
+      \verb{url}
+      \verb https://www.jasss.org/11/1/5.html
+      \endverb
     \endentry
     \entry{nasem2024digitaltwins}{book}{}
       \name{author}{1}{}{%
@@ -993,6 +1414,64 @@
       \field{year}{1971}
       \field{pages}{143\bibrangedash 186}
       \range{pages}{44}
+    \endentry
+    \entry{shmueli2010explain}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e5932cf12165e5dd654a70a1b84c0c17}{%
+           family={Shmueli},
+           familyi={S\bibinitperiod},
+           given={Galit},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{fullhash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{bibnamehash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{authorbibnamehash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{authornamehash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{authorfullhash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Statistical Science}
+      \field{number}{3}
+      \field{title}{To Explain or to Predict?}
+      \field{volume}{25}
+      \field{year}{2010}
+      \field{pages}{289\bibrangedash 310}
+      \range{pages}{22}
+    \endentry
+    \entry{sterman2000business}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a94a6f9bd043af36be76835a8bd7d9b}{%
+           family={Sterman},
+           familyi={S\bibinitperiod},
+           given={John\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Irwin/McGraw-Hill}%
+      }
+      \strng{namehash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{fullhash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{bibnamehash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{authorbibnamehash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{authornamehash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{authorfullhash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Business Dynamics: Systems Thinking and Modeling for a Complex World}
+      \field{year}{2000}
     \endentry
     \entry{tenbroeke2016sensitivity}{article}{}
       \name{author}{3}{}{%
@@ -1182,6 +1661,53 @@
       \field{labeltitlesource}{title}
       \field{title}{An Introduction to Agent-Based Modeling: Modeling Natural, Social, and Engineered Complex Systems with {NetLogo}}
       \field{year}{2015}
+    \endentry
+    \entry{windrum2007empirical}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9a6445fa761dd2e74629f8794d52a19d}{%
+           family={Windrum},
+           familyi={W\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3c219b63c2260bcbb366d2cda562a6b}{%
+           family={Fagiolo},
+           familyi={F\bibinitperiod},
+           given={Giorgio},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=27b57ba5c09e16a686962b7ed8635529}{%
+           family={Moneta},
+           familyi={M\bibinitperiod},
+           given={Alessio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{470d8207ebdf6395b937f36d0763a264}
+      \strng{fullhash}{27b4b2d0b236777f64bad386ad98c7b3}
+      \strng{bibnamehash}{27b4b2d0b236777f64bad386ad98c7b3}
+      \strng{authorbibnamehash}{27b4b2d0b236777f64bad386ad98c7b3}
+      \strng{authornamehash}{470d8207ebdf6395b937f36d0763a264}
+      \strng{authorfullhash}{27b4b2d0b236777f64bad386ad98c7b3}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{8}
+      \field{journaltitle}{Journal of Artificial Societies and Social Simulation}
+      \field{number}{2}
+      \field{title}{Empirical Validation of Agent-Based Models: Alternatives and Prospects}
+      \field{volume}{10}
+      \field{year}{2007}
+      \verb{urlraw}
+      \verb https://www.jasss.org/10/2/8.html
+      \endverb
+      \verb{url}
+      \verb https://www.jasss.org/10/2/8.html
+      \endverb
     \endentry
   \enddatalist
   \datalist[entry]{nyt/global//global/global}
@@ -1276,6 +1802,54 @@
       \field{pages}{16\bibrangedash 22}
       \range{pages}{7}
     \endentry
+    \entry{axtell1996aligning}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=72317533179c1028e7345021728f7612}{%
+           family={Axtell},
+           familyi={A\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e46fddf6d412d66cae997840c9ba5f34}{%
+           family={Axelrod},
+           familyi={A\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ac29b1adefc5d4d182dabb3ee146a662}{%
+           family={Epstein},
+           familyi={E\bibinitperiod},
+           given={Joshua\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96054330445518b28d793fbf550a0611}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={Michael\bibnamedelima D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d8dbf4789db28733eda60a934adf9ab3}
+      \strng{fullhash}{d6bdd33b803c3f38785d5d6fc9ea306f}
+      \strng{bibnamehash}{d6bdd33b803c3f38785d5d6fc9ea306f}
+      \strng{authorbibnamehash}{d6bdd33b803c3f38785d5d6fc9ea306f}
+      \strng{authornamehash}{d8dbf4789db28733eda60a934adf9ab3}
+      \strng{authorfullhash}{d6bdd33b803c3f38785d5d6fc9ea306f}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computational \& Mathematical Organization Theory}
+      \field{number}{2}
+      \field{title}{Aligning Simulation Models: A Case Study and Results}
+      \field{volume}{1}
+      \field{year}{1996}
+      \field{pages}{123\bibrangedash 141}
+      \range{pages}{19}
+    \endentry
     \entry{barocas2016big}{article}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=cb55e045fbd37698b0b60a60b567ab83}{%
@@ -1440,22 +2014,32 @@
       \endverb
     \endentry
     \entry{collins2024validation}{article}{}
-      \true{moreauthor}
-      \true{morelabelname}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=552a80ccb901f13e8efc2b9155309c1a}{%
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=dbd31d05c6facdb22147b6f9c0231b01}{%
            family={Collins},
            familyi={C\bibinitperiod},
-           given={A.},
+           given={Andrew},
            giveni={A\bibinitperiod},
            givenun=0}}%
+        {{un=0,uniquepart=base,hash=9620117be64e2069873d66d82d4ca004}{%
+           family={Koehler},
+           familyi={K\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31581d05b7685adfa6a19591a955d6a4}{%
+           family={Lynch},
+           familyi={L\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{fullhash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{bibnamehash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{authorbibnamehash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{authornamehash}{b4eea5ddad34f5ea5668a768f0f21dd2}
-      \strng{authorfullhash}{b4eea5ddad34f5ea5668a768f0f21dd2}
+      \strng{namehash}{f04ef97a1b5e3e4e84527bbdf1fc9cda}
+      \strng{fullhash}{65248f93fba13e94d5881713fdb634ca}
+      \strng{bibnamehash}{65248f93fba13e94d5881713fdb634ca}
+      \strng{authorbibnamehash}{65248f93fba13e94d5881713fdb634ca}
+      \strng{authornamehash}{f04ef97a1b5e3e4e84527bbdf1fc9cda}
+      \strng{authorfullhash}{65248f93fba13e94d5881713fdb634ca}
       \field{sortinit}{C}
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{extradatescope}{labelyear}
@@ -1472,6 +2056,173 @@
       \verb{doi}
       \verb 10.18564/jasss.5258
       \endverb
+    \endentry
+    \entry{conte2012manifesto}{article}{}
+      \name{author}{14}{}{%
+        {{un=0,uniquepart=base,hash=50ec2260a3a7e3986b7e335438fa7706}{%
+           family={Conte},
+           familyi={C\bibinitperiod},
+           given={Rosaria},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f06f662cc6ff7378a1c28613c4cb8c5}{%
+           family={Gilbert},
+           familyi={G\bibinitperiod},
+           given={Nigel},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1b755f1d4bc7049a73df0f4a4c6999b1}{%
+           family={Bonelli},
+           familyi={B\bibinitperiod},
+           given={Giorgia},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7c21e45f72483189a9a452862c8378bc}{%
+           family={Cioffi-Revilla},
+           familyi={C\bibinithyphendelim R\bibinitperiod},
+           given={Claudio},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d2fab89b3beda9cbddabaa3c50947ee6}{%
+           family={Deffuant},
+           familyi={D\bibinitperiod},
+           given={Guillaume},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ed0a0297e5b7b46ff549ae8f1494c6ee}{%
+           family={Kertész},
+           familyi={K\bibinitperiod},
+           given={János},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7144c0bfd01cbf1afe3f7fd7b9650abe}{%
+           family={Loreto},
+           familyi={L\bibinitperiod},
+           given={Vittorio},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=988e88aff324d475e63d41281c684ecd}{%
+           family={Moat},
+           familyi={M\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=debc8063a11c06aed7ab4b618c6a9bd5}{%
+           family={Nadal},
+           familyi={N\bibinitperiod},
+           given={Jean-Philippe},
+           giveni={J\bibinithyphendelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cde73c53ce0a6dd8e5cc9eaccf397ba7}{%
+           family={Sanchez},
+           familyi={S\bibinitperiod},
+           given={Angel},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aec78a6f897bf435ba57d958cec89bed}{%
+           family={Nowak},
+           familyi={N\bibinitperiod},
+           given={Andrzej},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=20b231e6594fb90b80cc3127eac084d7}{%
+           family={Flache},
+           familyi={F\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6fc367b65e90b5c13537b916f8a401e4}{%
+           family={San\bibnamedelima Miguel},
+           familyi={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Maxi},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6f85b2d8868cd1e16ae5c55cf158b6ce}{%
+           family={Helbing},
+           familyi={H\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9d207f0143803c927dcd912a87ce9052}
+      \strng{fullhash}{bb17f2987ac67150879049a31558d91d}
+      \strng{bibnamehash}{bb17f2987ac67150879049a31558d91d}
+      \strng{authorbibnamehash}{bb17f2987ac67150879049a31558d91d}
+      \strng{authornamehash}{9d207f0143803c927dcd912a87ce9052}
+      \strng{authorfullhash}{bb17f2987ac67150879049a31558d91d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The European Physical Journal Special Topics}
+      \field{title}{Manifesto of Computational Social Science}
+      \field{volume}{214}
+      \field{year}{2012}
+      \field{pages}{325\bibrangedash 346}
+      \range{pages}{22}
+    \endentry
+    \entry{eddy2012model}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=bcd3c38de89171136aed94d4a21d8063}{%
+           family={Eddy},
+           familyi={E\bibinitperiod},
+           given={David\bibnamedelima M.},
+           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8d179cc95fb476c551669dff07d0b77}{%
+           family={Hollingworth},
+           familyi={H\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d0bc5316632894f6ea12224fc40498ce}{%
+           family={Caro},
+           familyi={C\bibinitperiod},
+           given={Jaime\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c54671f15f2ff56471d3846f59867524}{%
+           family={Tsevat},
+           familyi={T\bibinitperiod},
+           given={Joel},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=95d8dc03e392e462d4c063b7f9115926}{%
+           family={McDonald},
+           familyi={M\bibinitperiod},
+           given={Kathleen\bibnamedelima M.},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f21500aa16972b9fa6d4d3d2d6387100}{%
+           family={Wong},
+           familyi={W\bibinitperiod},
+           given={John\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2729e444bca1657a177e14fe6b609267}
+      \strng{fullhash}{21687d84cbcbf4e938dd05ce5bc09a96}
+      \strng{bibnamehash}{21687d84cbcbf4e938dd05ce5bc09a96}
+      \strng{authorbibnamehash}{21687d84cbcbf4e938dd05ce5bc09a96}
+      \strng{authornamehash}{2729e444bca1657a177e14fe6b609267}
+      \strng{authorfullhash}{21687d84cbcbf4e938dd05ce5bc09a96}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Medical Decision Making}
+      \field{number}{5}
+      \field{title}{Model Transparency and Validation: A Report of the {ISPOR-SMDM} Modeling Good Research Practices Task Force-7}
+      \field{volume}{32}
+      \field{year}{2012}
+      \field{pages}{733\bibrangedash 743}
+      \range{pages}{11}
     \endentry
     \entry{epstein1999generative}{article}{}
       \name{author}{1}{}{%
@@ -1571,6 +2322,102 @@
       \field{edition}{2}
       \field{title}{Simulation for the Social Scientist}
       \field{year}{2005}
+    \endentry
+    \entry{grimm2014trace}{article}{}
+      \name{author}{12}{}{%
+        {{un=0,uniquepart=base,hash=1afed3b8eacb2219efb8bbe1f6581962}{%
+           family={Grimm},
+           familyi={G\bibinitperiod},
+           given={Volker},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b06ea0f3f92f132cc4b0c70439d5427f}{%
+           family={Augusiak},
+           familyi={A\bibinitperiod},
+           given={Jakub},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=89eee752da426b2a83973f26ca8511da}{%
+           family={Focks},
+           familyi={F\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd1f33a55f09f42c57ae717ff0cd0c2f}{%
+           family={Frank},
+           familyi={F\bibinitperiod},
+           given={Britta\bibnamedelima M.},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a037e579c3a51a246f563c9dfe071cce}{%
+           family={Gabsi},
+           familyi={G\bibinitperiod},
+           given={Fadwa},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f35513baf0206c0d8b07d8468ca76c3e}{%
+           family={Johnston},
+           familyi={J\bibinitperiod},
+           given={Alison\bibnamedelimb S.\bibnamedelimi A.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09896aa5fbccc018f8f5276bd3c2cc51}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Chao},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0213d3229808fa487b8f878e84fe19a2}{%
+           family={Martin},
+           familyi={M\bibinitperiod},
+           given={Bret\bibnamedelima T.},
+           giveni={B\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d55b3c56c6a0cd10821dde680222d1ad}{%
+           family={Meli},
+           familyi={M\bibinitperiod},
+           given={Mattia},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f003e3c1ba182dbadc656d0deaadc00}{%
+           family={Radchuk},
+           familyi={R\bibinitperiod},
+           given={Viktoriia},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0eaf19c51dc6588d73b75366bdb236cb}{%
+           family={Thorbek},
+           familyi={T\bibinitperiod},
+           given={Pernille},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f57cb4e96e0868ea82e800df4a0f0fe}{%
+           family={Railsback},
+           familyi={R\bibinitperiod},
+           given={Steven\bibnamedelima F.},
+           giveni={S\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{34a4de0c97c67c80ceb4801a22916c07}
+      \strng{fullhash}{dea70b9126b835af1caa6facb06eb348}
+      \strng{bibnamehash}{dea70b9126b835af1caa6facb06eb348}
+      \strng{authorbibnamehash}{dea70b9126b835af1caa6facb06eb348}
+      \strng{authornamehash}{34a4de0c97c67c80ceb4801a22916c07}
+      \strng{authorfullhash}{dea70b9126b835af1caa6facb06eb348}
+      \field{extraname}{1}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Ecological Modelling}
+      \field{title}{Towards Better Modelling and Decision Support: Documenting Model Development, Testing, and Analysis Using {TRACE}}
+      \field{volume}{280}
+      \field{year}{2014}
+      \field{pages}{129\bibrangedash 139}
+      \range{pages}{11}
     \endentry
     \entry{grimm2020odd}{article}{}
       \name{author}{19}{}{%
@@ -1695,6 +2542,7 @@
       \strng{authorbibnamehash}{d8bbfa9797027eac298b23d51af459f7}
       \strng{authornamehash}{34a4de0c97c67c80ceb4801a22916c07}
       \strng{authorfullhash}{d8bbfa9797027eac298b23d51af459f7}
+      \field{extraname}{2}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -1793,6 +2641,37 @@
       \field{year}{2023}
       \verb{doi}
       \verb 10.3386/w31122
+      \endverb
+    \endentry
+    \entry{klugl2008validation}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cb61b3eb11b469396695513b3a6d6c20}{%
+           family={Klügl},
+           familyi={K\bibinitperiod},
+           given={Franziska},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{fullhash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{bibnamehash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{authorbibnamehash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{authornamehash}{cb61b3eb11b469396695513b3a6d6c20}
+      \strng{authorfullhash}{cb61b3eb11b469396695513b3a6d6c20}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 2008 {ACM} Symposium on Applied Computing}
+      \field{title}{A Validation Methodology for Agent-Based Simulations}
+      \field{year}{2008}
+      \field{pages}{39\bibrangedash 43}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1145/1363686.1363696
       \endverb
     \endentry
     \entry{lazer2009computational}{article}{}
@@ -1912,6 +2791,39 @@
       \verb 10.1126/science.1167742
       \endverb
     \endentry
+    \entry{macal2016everything}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d977b12a90e41da3c0d4291dfc3d53fd}{%
+           family={Macal},
+           familyi={M\bibinitperiod},
+           given={Charles\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{fullhash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{bibnamehash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{authorbibnamehash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{authornamehash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \strng{authorfullhash}{d977b12a90e41da3c0d4291dfc3d53fd}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Simulation}
+      \field{number}{2}
+      \field{title}{Everything You Need to Know About Agent-Based Modelling and Simulation}
+      \field{volume}{10}
+      \field{year}{2016}
+      \field{pages}{144\bibrangedash 156}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1057/jos.2016.7
+      \endverb
+    \endentry
     \entry{macy2002factors}{article}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=1a631615457be49b4c647d992c07a139}{%
@@ -1980,6 +2892,41 @@
       \field{labeltitlesource}{title}
       \field{title}{Models as Mediators: Perspectives on Natural and Social Science}
       \field{year}{1999}
+    \endentry
+    \entry{moss2008alternative}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3cc0d3833bd24fbf768667245b79ae7d}{%
+           family={Moss},
+           familyi={M\bibinitperiod},
+           given={Scott},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{fullhash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{bibnamehash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{authorbibnamehash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{authornamehash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \strng{authorfullhash}{3cc0d3833bd24fbf768667245b79ae7d}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{5}
+      \field{journaltitle}{Journal of Artificial Societies and Social Simulation}
+      \field{number}{1}
+      \field{title}{Alternative Approaches to the Empirical Validation of Agent-Based Models}
+      \field{volume}{11}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://www.jasss.org/11/1/5.html
+      \endverb
+      \verb{url}
+      \verb https://www.jasss.org/11/1/5.html
+      \endverb
     \endentry
     \entry{nasem2024digitaltwins}{book}{}
       \name{author}{1}{}{%
@@ -2159,6 +3106,64 @@
       \field{year}{1971}
       \field{pages}{143\bibrangedash 186}
       \range{pages}{44}
+    \endentry
+    \entry{shmueli2010explain}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e5932cf12165e5dd654a70a1b84c0c17}{%
+           family={Shmueli},
+           familyi={S\bibinitperiod},
+           given={Galit},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{fullhash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{bibnamehash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{authorbibnamehash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{authornamehash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \strng{authorfullhash}{e5932cf12165e5dd654a70a1b84c0c17}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Statistical Science}
+      \field{number}{3}
+      \field{title}{To Explain or to Predict?}
+      \field{volume}{25}
+      \field{year}{2010}
+      \field{pages}{289\bibrangedash 310}
+      \range{pages}{22}
+    \endentry
+    \entry{sterman2000business}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a94a6f9bd043af36be76835a8bd7d9b}{%
+           family={Sterman},
+           familyi={S\bibinitperiod},
+           given={John\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Irwin/McGraw-Hill}%
+      }
+      \strng{namehash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{fullhash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{bibnamehash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{authorbibnamehash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{authornamehash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \strng{authorfullhash}{5a94a6f9bd043af36be76835a8bd7d9b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Business Dynamics: Systems Thinking and Modeling for a Complex World}
+      \field{year}{2000}
     \endentry
     \entry{tenbroeke2016sensitivity}{article}{}
       \name{author}{3}{}{%
@@ -2348,6 +3353,53 @@
       \field{labeltitlesource}{title}
       \field{title}{An Introduction to Agent-Based Modeling: Modeling Natural, Social, and Engineered Complex Systems with {NetLogo}}
       \field{year}{2015}
+    \endentry
+    \entry{windrum2007empirical}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9a6445fa761dd2e74629f8794d52a19d}{%
+           family={Windrum},
+           familyi={W\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3c219b63c2260bcbb366d2cda562a6b}{%
+           family={Fagiolo},
+           familyi={F\bibinitperiod},
+           given={Giorgio},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=27b57ba5c09e16a686962b7ed8635529}{%
+           family={Moneta},
+           familyi={M\bibinitperiod},
+           given={Alessio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{470d8207ebdf6395b937f36d0763a264}
+      \strng{fullhash}{27b4b2d0b236777f64bad386ad98c7b3}
+      \strng{bibnamehash}{27b4b2d0b236777f64bad386ad98c7b3}
+      \strng{authorbibnamehash}{27b4b2d0b236777f64bad386ad98c7b3}
+      \strng{authornamehash}{470d8207ebdf6395b937f36d0763a264}
+      \strng{authorfullhash}{27b4b2d0b236777f64bad386ad98c7b3}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{8}
+      \field{journaltitle}{Journal of Artificial Societies and Social Simulation}
+      \field{number}{2}
+      \field{title}{Empirical Validation of Agent-Based Models: Alternatives and Prospects}
+      \field{volume}{10}
+      \field{year}{2007}
+      \verb{urlraw}
+      \verb https://www.jasss.org/10/2/8.html
+      \endverb
+      \verb{url}
+      \verb https://www.jasss.org/10/2/8.html
+      \endverb
     \endentry
   \enddatalist
 \endrefsection
